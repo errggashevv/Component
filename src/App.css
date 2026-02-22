@@ -1,0 +1,188 @@
+h1{
+    text-align: center;
+    margin-top: 50px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    margin-left: 130px;
+    margin-top: 50px;
+}
+
+h2{
+    font-size: 30px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.five{
+    width: 700px;
+    margin-left: 400px;
+}
+
+.six div{
+    width: 400px;
+    height: 150px;
+    background-color: gray;
+
+}
+
+.card div{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    -webkit-box-shadow: 1px 2px 16px 6px rgba(34, 60, 80, 0.2);
+-moz-box-shadow: 1px 2px 16px 6px rgba(34, 60, 80, 0.2);
+box-shadow: 1px 2px 16px 6px rgba(34, 60, 80, 0.2);
+margin-top: 50px;
+}
+
+.card{
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.card button{
+    width: 150px;
+    height: 40px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 30px;
+}
+
+.btn{
+    background-color: rgba(35, 189, 238, 0.9);
+}
+
+.box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.box img{
+    width: 500px;
+}
+
+.box h1{
+    font-size: 50px;
+    color: black;
+    width: 800px;
+    margin-left: 15px;
+}
+
+.box p{
+    width: 700px;
+    margin-left: 30px;
+}
+
+.box a{
+    margin-left: 30px;
+}
+
+.aa{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.aa h1{
+    font-size: 40px;
+}
+
+.aa p{
+    width: 600px;
+    height: 100px;
+}
+
+.aa img{
+    width: 500px;
+}
+
+.hh{
+    margin-top: 50px;
+}
+
+.seven{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.seven img{
+    width: 550px;
+}
+
+.seven h1{
+    width: 350px;
+    font-size: 40px;
+}
+
+.seven p{
+    width: 500px;
+}
+
+.aaa img{
+    width: 550px;
+}
+
+.aaa{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.aaa h1{
+    width: 400px;
+    font-size: 40px;
+}
+
+.aaa p{
+    width: 500px;
+}
+
+.ww{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.ww img{
+    width: 550px;
+}
+
+.ww h1{
+    width: 300px;
+    font-size: 40px;
+}
+
+.ww p{
+    width: 500px;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    
+    color: white;
+}
+
+footer{
+    background-color: rgba(37, 38, 65, 1);
+    width: 100%;
+    height: 500px;
+}
+
+.footer img{
+    margin-top: 30px;
+}

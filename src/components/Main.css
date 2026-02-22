@@ -1,0 +1,29 @@
+b{
+    color: orange;
+}
+
+.four{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.four img{
+    width: 450px;
+}
+
+.four h1{
+    font-size: 50px;
+    color: black;
+    width: 400px;
+}
+
+.four button{
+    width: 100px;
+    height: 40px;
+    border-radius: 15px;
+    border: none;
+    background-color: orange;
+}
+
